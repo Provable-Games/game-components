@@ -81,5 +81,5 @@ fuzzer_runs = 24
 
 [[tool.snforge.fork]]
 name = "MAINNET"
-url = "https://api.cartridge.gg/x/starknet/mainnet/rpc/v0_9"
+url = "https://rpc.provable.games/rpc"
 block_id.tag = "latest"
